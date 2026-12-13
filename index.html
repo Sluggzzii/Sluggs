@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: brand name and description -->
+  <title>Example brand</title>
+  <meta name="description" content="Demo website for a fictional clothing brand.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">EXAMPLE BRAND NAME</div>
+    <nav><a href="#shop">Shop</a><a href="#about">About</a></nav>
+    <button class="bag-btn" id="openBag">Cart (<span id="count">0</span>)</button>
+  </header>
+
+  <div class="hero">
+    <h1>EXAMPLE<br><span>SLOGAN</span></h1> <!-- EDIT: slogan -->
+    <p>Example paragraph</p>
+    <a class="btn" href="#shop">Shop</a>
+  </div>
+
+  <main>
+    <section id="shop">
+      <h2>Explore</h2>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+    <section id="about">
+      <h2>About the brand</h2>
+      <p>Give information about the brand</p>
+    </section>
+  </main>
+
+  <dialog id="bag" aria-label="Shopping bag">
+    <div class="bag-head"><h2>Your Cart</h2><button class="link" id="closeBag">Close</button></div>
+    <div id="items"></div>
+    <p class="total" id="total"></p>
+    <button class="btn" id="checkout">Order on WhatsAPP</button>
+    <p id="status" role="status"></p>
+  </dialog>
+
+  <footer>&copy; <span id="year"></span> Example brand name</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
